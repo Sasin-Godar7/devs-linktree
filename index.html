@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Developers GitHub — Frosted Glass Linktree</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['"Plus Jakarta Sans"', "ui-sans-serif", "system-ui", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="min-h-screen bg-[#160f0e] font-sans text-[#fbf7ee] antialiased selection:bg-white/25 selection:text-white">
+    <!-- Fullscreen front-view college background (swap assets/bg.jpg with your photo anytime) -->
+    <div
+      id="bgBackdrop"
+      aria-hidden="true"
+      class="fixed inset-0 z-0 bg-cover bg-center bg-no-repeat transition-[filter] duration-300"
+      style="
+        background-image:
+          radial-gradient(circle at 50% 45%, rgba(16, 10, 12, 0.14), rgba(14, 9, 10, 0.48) 100%),
+          url('assets/bg.jpg');
+      "
+    ></div>
+
+    <main class="relative z-10 grid min-h-dvh place-items-center px-4 py-8">
+      <section
+        aria-label="Developers GitHub Linktree"
+        class="relative w-full max-w-[404px] overflow-hidden rounded-[40px] border border-white/40 bg-gradient-to-br from-white/[0.18] via-[#261612]/[0.38] to-[#0f0a09]/[0.54] px-6 pt-7 pb-7 ring-1 ring-inset ring-white/20 shadow-[0_32px_72px_rgba(0,0,0,0.5),inset_0_1.5px_2px_rgba(255,255,255,0.6),inset_0_-1.5px_3px_rgba(255,195,155,0.2)] backdrop-blur-[42px] backdrop-saturate-[165%] backdrop-contrast-[1.06]"
+      >
+        <!-- Diagonal glass light reflection sheen -->
+        <div
+          aria-hidden="true"
+          class="pointer-events-none absolute inset-0 bg-gradient-to-tr from-transparent via-white/[0.04] to-white/[0.16]"
+        ></div>
+
+        <!-- Subtle frosted glass micro-grain -->
+        <div
+          aria-hidden="true"
+          class="pointer-events-none absolute inset-0 opacity-[0.035]"
+          style="
+            background-image: url(&quot;data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E&quot;);
+          "
+        ></div>
+
+        <!-- Headline with refractive liquid-glass pill -->
+        <div class="relative mb-6 pt-1">
+          <h1 class="text-[clamp(1.68rem,5vw,1.95rem)] leading-[1.18] font-semibold tracking-[-0.03em] text-[#fbf7ee] drop-shadow-[0_2px_10px_rgba(0,0,0,0.22)]">
+            Find the developers
+            <span
+              class="mx-0.5 inline-block -translate-y-0.5 -rotate-[4deg] rounded-full border border-white/65 bg-gradient-to-b from-white/30 via-white/[0.08] to-white/20 px-3.5 pt-[3px] pb-1 align-middle text-[0.68em] font-medium text-white shadow-[0_8px_18px_rgba(0,0,0,0.3),inset_0_1.5px_2px_rgba(255,255,255,0.85),inset_0_-2px_4px_rgba(0,0,0,0.22)] backdrop-blur-md"
+            >
+              GitHub
+            </span>
+            profile here
+          </h1>
+        </div>
+
+        <!-- 4 Developer GitHub Profile Links -->
+        <nav aria-label="Developer GitHub profiles" class="relative mb-6 flex flex-col gap-3">
+          <a
+            href="https://github.com/Sasin-Godar7"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="link-item group flex items-center gap-3.5 rounded-[18px] border border-white/20 bg-white/[0.08] px-3.5 py-3 text-[#fbf7ee] no-underline shadow-[inset_0_1px_0_rgba(255,255,255,0.22)] backdrop-blur-md transition duration-200 ease-out hover:-translate-y-0.5 hover:border-white/35 hover:bg-[#100d0c]/70 hover:shadow-[0_12px_28px_rgba(0,0,0,0.32),inset_0_1px_0_rgba(255,255,255,0.32)] active:translate-y-0 active:scale-[0.99]"
+          >
+            <span class="relative h-10 w-10 shrink-0 overflow-hidden rounded-full border border-white/45 bg-white/10 shadow-[0_4px_12px_rgba(0,0,0,0.28),inset_0_1px_1px_rgba(255,255,255,0.45)] transition duration-200 group-hover:scale-105 group-hover:border-white/70">
+              <img
+                src="https://github.com/Sasin-Godar7.png?size=128"
+                alt="Sasin Godar GitHub avatar"
+                loading="lazy"
+                class="h-full w-full object-cover"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"
+              />
+              <span aria-hidden="true" class="hidden h-full w-full place-items-center text-white">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"
+                  />
+                </svg>
+              </span>
+            </span>
+            <span class="flex min-w-0 flex-1 flex-col gap-0.5">
+              <span class="link-title text-[0.95rem] font-semibold tracking-[-0.01em] text-white">Sasin Godar</span>
+              <span class="truncate text-[0.76rem] text-[#fbf7ee]/75">github.com/Sasin-Godar7</span>
+            </span>
+            <span aria-hidden="true" class="grid h-7 w-7 place-items-center rounded-full text-[0.9rem] text-white/80 transition duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white">↗</span>
+          </a>
+
+          <a
+            href="https://github.com/anuzdhk"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="link-item group flex items-center gap-3.5 rounded-[18px] border border-white/20 bg-white/[0.08] px-3.5 py-3 text-[#fbf7ee] no-underline shadow-[inset_0_1px_0_rgba(255,255,255,0.22)] backdrop-blur-md transition duration-200 ease-out hover:-translate-y-0.5 hover:border-white/35 hover:bg-[#100d0c]/70 hover:shadow-[0_12px_28px_rgba(0,0,0,0.32),inset_0_1px_0_rgba(255,255,255,0.32)] active:translate-y-0 active:scale-[0.99]"
+          >
+            <span class="relative h-10 w-10 shrink-0 overflow-hidden rounded-full border border-white/45 bg-white/10 shadow-[0_4px_12px_rgba(0,0,0,0.28),inset_0_1px_1px_rgba(255,255,255,0.45)] transition duration-200 group-hover:scale-105 group-hover:border-white/70">
+              <img
+                src="https://github.com/anuzdhk.png?size=128"
+                alt="Anuj Dhakal GitHub avatar"
+                loading="lazy"
+                class="h-full w-full object-cover"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"
+              />
+              <span aria-hidden="true" class="hidden h-full w-full place-items-center text-white">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"
+                  />
+                </svg>
+              </span>
+            </span>
+            <span class="flex min-w-0 flex-1 flex-col gap-0.5">
+              <span class="link-title text-[0.95rem] font-semibold tracking-[-0.01em] text-white">Anuj Dhakal</span>
+              <span class="truncate text-[0.76rem] text-[#fbf7ee]/75">github.com/anuzdhk</span>
+            </span>
+            <span aria-hidden="true" class="grid h-7 w-7 place-items-center rounded-full text-[0.9rem] text-white/80 transition duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white">↗</span>
+          </a>
+
+          <a
+            href="https://github.com/ashok21045"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="link-item group flex items-center gap-3.5 rounded-[18px] border border-white/20 bg-white/[0.08] px-3.5 py-3 text-[#fbf7ee] no-underline shadow-[inset_0_1px_0_rgba(255,255,255,0.22)] backdrop-blur-md transition duration-200 ease-out hover:-translate-y-0.5 hover:border-white/35 hover:bg-[#100d0c]/70 hover:shadow-[0_12px_28px_rgba(0,0,0,0.32),inset_0_1px_0_rgba(255,255,255,0.32)] active:translate-y-0 active:scale-[0.99]"
+          >
+            <span class="relative h-10 w-10 shrink-0 overflow-hidden rounded-full border border-white/45 bg-white/10 shadow-[0_4px_12px_rgba(0,0,0,0.28),inset_0_1px_1px_rgba(255,255,255,0.45)] transition duration-200 group-hover:scale-105 group-hover:border-white/70">
+              <img
+                src="https://github.com/ashok21045.png?size=128"
+                alt="Ashok Poudel GitHub avatar"
+                loading="lazy"
+                class="h-full w-full object-cover"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"
+              />
+              <span aria-hidden="true" class="hidden h-full w-full place-items-center text-white">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"
+                  />
+                </svg>
+              </span>
+            </span>
+            <span class="flex min-w-0 flex-1 flex-col gap-0.5">
+              <span class="link-title text-[0.95rem] font-semibold tracking-[-0.01em] text-white">Ashok Poudel</span>
+              <span class="truncate text-[0.76rem] text-[#fbf7ee]/75">github.com/ashok21045</span>
+            </span>
+            <span aria-hidden="true" class="grid h-7 w-7 place-items-center rounded-full text-[0.9rem] text-white/80 transition duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white">↗</span>
+          </a>
+
+          <a
+            href="https://github.com/Prabinthapadev21"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="link-item group flex items-center gap-3.5 rounded-[18px] border border-white/20 bg-white/[0.08] px-3.5 py-3 text-[#fbf7ee] no-underline shadow-[inset_0_1px_0_rgba(255,255,255,0.22)] backdrop-blur-md transition duration-200 ease-out hover:-translate-y-0.5 hover:border-white/35 hover:bg-[#100d0c]/70 hover:shadow-[0_12px_28px_rgba(0,0,0,0.32),inset_0_1px_0_rgba(255,255,255,0.32)] active:translate-y-0 active:scale-[0.99]"
+          >
+            <span class="relative h-10 w-10 shrink-0 overflow-hidden rounded-full border border-white/45 bg-white/10 shadow-[0_4px_12px_rgba(0,0,0,0.28),inset_0_1px_1px_rgba(255,255,255,0.45)] transition duration-200 group-hover:scale-105 group-hover:border-white/70">
+              <img
+                src="https://github.com/Prabinthapadev21.png?size=128"
+                alt="Prabin Thapa GitHub avatar"
+                loading="lazy"
+                class="h-full w-full object-cover"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"
+              />
+              <span aria-hidden="true" class="hidden h-full w-full place-items-center text-white">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"
+                  />
+                </svg>
+              </span>
+            </span>
+            <span class="flex min-w-0 flex-1 flex-col gap-0.5">
+              <span class="link-title text-[0.95rem] font-semibold tracking-[-0.01em] text-white">Prabin Thapa</span>
+              <span class="truncate text-[0.76rem] text-[#fbf7ee]/75">github.com/Prabinthapadev21</span>
+            </span>
+            <span aria-hidden="true" class="grid h-7 w-7 place-items-center rounded-full text-[0.9rem] text-white/80 transition duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white">↗</span>
+          </a>
+        </nav>
+
+        <!-- Bottom white pill CTA -->
+        <button
+          type="button"
+          id="copyAllBtn"
+          class="relative w-full cursor-pointer rounded-full bg-white px-5 py-[15px] text-[0.95rem] font-semibold tracking-[-0.01em] text-[#141414] shadow-[0_12px_28px_rgba(0,0,0,0.3),inset_0_1px_0_rgba(255,255,255,0.9)] transition duration-200 hover:-translate-y-0.5 hover:bg-[#f6f2e9] active:translate-y-0 active:scale-[0.99]"
+        >
+          Share Team Links
+        </button>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
